@@ -1,69 +1,69 @@
 # Batting Cages in the US and Canada — open dataset
 
-**1,173 batting cages** across 56 US states, Canadian provinces and territories (DC included), exported from the live directory **[BattingCages.fyi](https://battingcages.fyi)**. Free to download as CSV and GeoJSON under the [ODbL 1.0](LICENSE). Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+**1,118 batting cages** across 56 US states, Canadian provinces and territories (DC included), exported from the live directory **[BattingCages.fyi](https://battingcages.fyi)**. Free to download as CSV and GeoJSON under the [ODbL 1.0](LICENSE). Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 - 🌐 Browse it on the site: **[battingcages.fyi](https://battingcages.fyi)**, with a page for every listing and a city page for every city with 3+ listings
-- 📄 [`battingcages.csv`](battingcages.csv): one row per place (1,173 rows)
+- 📄 [`battingcages.csv`](battingcages.csv): one row per place (1,118 rows)
 - 🗺️ [`battingcages.geojson`](battingcages.geojson): the same rows as GeoJSON points (WGS84)
 - 🔄 Snapshot date: 2026-12-14
 
 ## What's in it
 
-This dataset lists baseball and softball batting cages, including cages at parks, sports complexes and family entertainment centers in the United States (1,038 rows) and Canada (135 rows). Every row links to its page on [BattingCages.fyi](https://battingcages.fyi) (`listing_url`), its city page where one exists (`city_url`), and its source element on OpenStreetMap (`osm_url`).
+This dataset lists baseball and softball batting cages, including cages at parks, sports complexes and family entertainment centers in the United States (988 rows) and Canada (130 rows). Every row links to its page on [BattingCages.fyi](https://battingcages.fyi) (`listing_url`), its city page where one exists (`city_url`), and its source element on OpenStreetMap (`osm_url`).
 
 ### Categories
 
 | category | meaning | rows |
 |---|---|---|
-| `batting_cage` | batting cage | 1,173 |
+| `batting_cage` | batting cage | 1,118 |
 
 ### Columns
 
 | column | description | non-empty rows |
 |---|---|---|
-| `id` | Stable identifier: the OpenStreetMap element (`node/123`, `way/123`, `relation/123`) | 1,173 |
-| `name` | Place name as tagged in OpenStreetMap | 1,173 |
-| `category` | Type of place (see categories below) | 1,173 |
-| `parent_facility` | Park or sports complex the cage belongs to, when known | 922 |
-| `address` | Formatted street address, when tagged | 49 |
+| `id` | Stable identifier: the OpenStreetMap element (`node/123`, `way/123`, `relation/123`) | 1,118 |
+| `name` | Place name as tagged in OpenStreetMap | 1,118 |
+| `category` | Type of place (see categories below) | 1,118 |
+| `parent_facility` | Park or sports complex the cage belongs to, when known | 870 |
+| `address` | Formatted street address, when tagged | 48 |
 | `postcode` | ZIP or postal code, when tagged | 39 |
-| `city` | City or town the listing is filed under on the site | 1,173 |
-| `state` | US state or Canadian province/territory | 1,173 |
-| `state_code` | Two-letter state/province code | 1,173 |
-| `country` | `US` or `CA` | 1,173 |
-| `lat` | Latitude (WGS84) | 1,173 |
-| `lon` | Longitude (WGS84) | 1,173 |
+| `city` | City or town the listing is filed under on the site | 1,118 |
+| `state` | US state or Canadian province/territory | 1,118 |
+| `state_code` | Two-letter state/province code | 1,118 |
+| `country` | `US` or `CA` | 1,118 |
+| `lat` | Latitude (WGS84) | 1,118 |
+| `lon` | Longitude (WGS84) | 1,118 |
 | `website` | Website, when tagged | 25 |
 | `phone` | Phone number, when tagged | 20 |
 | `opening_hours` | Opening hours in OSM `opening_hours` syntax, when tagged | 12 |
-| `operator` | Operator, when tagged | 22 |
+| `operator` | Operator, when tagged | 21 |
 | `fee` | OSM `fee` tag | 22 |
-| `access` | OpenStreetMap `access` tag (public, customers, permit, ...) | 58 |
+| `access` | OpenStreetMap `access` tag (public, customers, permit, ...) | 56 |
 | `indoor` | Indoor (yes/no), when tagged | 9 |
-| `lit` | Lit at night (yes/no), when tagged | 59 |
+| `lit` | Lit at night (yes/no), when tagged | 58 |
 | `wheelchair` | OSM `wheelchair` tag | 1 |
-| `sports` | Sports tagged (semicolon-separated) | 312 |
-| `osm_ids` | All OpenStreetMap elements merged into this listing (semicolon-separated) | 1,173 |
-| `osm_type` | OSM element type | 1,173 |
-| `osm_id` | OSM element id | 1,173 |
-| `osm_url` | Link to the element on openstreetmap.org | 1,173 |
-| `listing_url` | The listing's page on the directory site | 1,173 |
-| `city_url` | The city page on the directory site (cities with 3+ listings have their own page) | 340 |
+| `sports` | Sports tagged (semicolon-separated) | 302 |
+| `osm_ids` | All OpenStreetMap elements merged into this listing (semicolon-separated) | 1,118 |
+| `osm_type` | OSM element type | 1,118 |
+| `osm_id` | OSM element id | 1,118 |
+| `osm_url` | Link to the element on openstreetmap.org | 1,118 |
+| `listing_url` | The listing's page on the directory site | 1,118 |
+| `city_url` | The city page on the directory site (cities with 3+ listings have their own page) | 280 |
 
 Empty cells mean the tag isn't present in OpenStreetMap yet. Multi-value fields are semicolon-separated in the CSV and plain values in the GeoJSON.
 
 ## Top cities
 
-- [Tucson, Arizona](https://battingcages.fyi/arizona/tucson/) (44 listings)
-- [Pittsburgh, Pennsylvania](https://battingcages.fyi/pennsylvania/pittsburgh/) (12 listings)
+- [Tucson, Arizona](https://battingcages.fyi/arizona/tucson/) (41 listings)
 - [Quebec, Quebec](https://battingcages.fyi/quebec/quebec/) (11 listings)
-- [Los Angeles, California](https://battingcages.fyi/california/los-angeles/) (11 listings)
-- [Montreal, Quebec](https://battingcages.fyi/quebec/montreal/) (9 listings)
-- [Mechanicsburg, Pennsylvania](https://battingcages.fyi/pennsylvania/mechanicsburg/) (9 listings)
+- [Pittsburgh, Pennsylvania](https://battingcages.fyi/pennsylvania/pittsburgh/) (11 listings)
+- [Los Angeles, California](https://battingcages.fyi/california/los-angeles/) (9 listings)
+- [Montreal, Quebec](https://battingcages.fyi/quebec/montreal/) (8 listings)
 - [Levis, Quebec](https://battingcages.fyi/quebec/levis/) (7 listings)
-- [Cumming, Georgia](https://battingcages.fyi/georgia/cumming/) (7 listings)
 - [Champaign, Illinois](https://battingcages.fyi/illinois/champaign/) (7 listings)
 - [San Diego, California](https://battingcages.fyi/california/san-diego/) (6 listings)
+- [Cumming, Georgia](https://battingcages.fyi/georgia/cumming/) (6 listings)
+- [Marietta, Georgia](https://battingcages.fyi/georgia/marietta/) (6 listings)
 
 See every state and province at [battingcages.fyi/states/](https://battingcages.fyi/states/).
 
